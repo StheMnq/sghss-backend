@@ -1,0 +1,15 @@
+{
+  "name": "sghss-backend",
+  "version": "1.0.0",
+  "description": "API Back-end do Sistema de Gestão Hospitalar (SGHSS)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "sqlite3": "^5.1.6"
+  }
+}
